@@ -1,0 +1,37 @@
+{
+  "name": "nx-mfe-workspace",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "start:shell": "nx serve shell",
+    "start:shop": "nx serve shop",
+    "build": "nx run-many -t build",
+    "build:shop": "nx build shop",
+    "preview:shop": "nx preview shop",
+    "test": "nx run-many -t test",
+    "test:ui": "nx test ui",
+    "test:shop": "nx test shop",
+    "test:shell": "nx test shell"
+  },
+  "dependencies": {
+    "@originjs/vite-plugin-federation": "^1.4.1",
+    "react": "^19.1.1",
+    "react-dom": "^19.1.1"
+  },
+  "devDependencies": {
+    "@nx/js": "^21.6.4",
+    "@nx/react": "^21.6.4",
+    "@nx/vite": "^21.6.4",
+    "@testing-library/jest-dom": "^6.8.0",
+    "@testing-library/react": "^16.3.0",
+    "@testing-library/user-event": "^14.6.1",
+    "@types/react": "^19.1.12",
+    "@types/react-dom": "^19.1.9",
+    "@vitejs/plugin-react": "^4.7.0",
+    "jsdom": "^26.1.0",
+    "nx": "^21.6.4",
+    "typescript": "~5.9.2",
+    "vite": "^7.1.5",
+    "vitest": "^3.2.4"
+  }
+}

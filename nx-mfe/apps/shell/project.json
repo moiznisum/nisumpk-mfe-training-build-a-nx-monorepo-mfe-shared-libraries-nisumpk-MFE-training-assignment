@@ -1,0 +1,31 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "shell",
+  "projectType": "application",
+  "sourceRoot": "apps/shell/src",
+  "targets": {
+    "serve": {
+      "executor": "@nx/vite:dev-server",
+      "options": {
+        "buildTarget": "shell:build",
+        "port": 3000,
+        "host": "localhost"
+      }
+    },
+    "build": {
+      "executor": "@nx/vite:build",
+      "outputs": ["{workspaceRoot}/dist/apps/shell"],
+      "options": {
+        "outputPath": "dist/apps/shell",
+        "configFile": "apps/shell/vite.config.ts",
+        "tsConfig": "apps/shell/tsconfig.app.json"
+      }
+    },
+    "test": {
+      "executor": "@nx/vite:test",
+      "options": {
+        "configFile": "apps/shell/vite.config.ts"
+      }
+    }
+  }
+}

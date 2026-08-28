@@ -1,0 +1,31 @@
+.shared-card {
+  padding: 22px;
+  border: 1px solid #e2e8f0;
+  border-radius: 14px;
+  background: #fff;
+  box-shadow: 0 8px 24px rgba(15, 23, 42, .07);
+}
+
+.shared-button {
+  width: 100%;
+  border: 0;
+  border-radius: 9px;
+  padding: 11px 14px;
+  background: #2563eb;
+  color: #fff;
+  cursor: pointer;
+  font: inherit;
+  font-weight: 700;
+  transition: transform .15s ease, opacity .15s ease;
+}
+
+.shared-button:hover { opacity: .92; }
+.shared-button:active { transform: translateY(1px); }
+.shared-button:focus-visible { outline: 3px solid #bfdbfe; outline-offset: 2px; }
+
+.shared-price {
+  display: inline-block;
+  color: #0f172a;
+  font-size: 22px;
+  font-weight: 800;
+}

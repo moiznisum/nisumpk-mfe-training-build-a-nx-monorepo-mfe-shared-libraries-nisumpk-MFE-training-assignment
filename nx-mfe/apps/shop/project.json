@@ -1,0 +1,31 @@
+{
+  "$schema": "../../node_modules/nx/schemas/project-schema.json",
+  "name": "shop",
+  "projectType": "application",
+  "sourceRoot": "apps/shop/src",
+  "targets": {
+    "serve": {
+      "executor": "@nx/vite:dev-server",
+      "options": {
+        "buildTarget": "shop:build",
+        "port": 3001,
+        "host": "localhost"
+      }
+    },
+    "build": {
+      "executor": "@nx/vite:build",
+      "outputs": ["{workspaceRoot}/dist/apps/shop"],
+      "options": {
+        "outputPath": "dist/apps/shop",
+        "configFile": "apps/shop/vite.config.ts",
+        "tsConfig": "apps/shop/tsconfig.app.json"
+      }
+    },
+    "test": {
+      "executor": "@nx/vite:test",
+      "options": {
+        "configFile": "apps/shop/vite.config.ts"
+      }
+    }
+  }
+}

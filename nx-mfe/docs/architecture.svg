@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+  <rect width="1200" height="760" fill="#f8fafc"/>
+  <text x="600" y="52" text-anchor="middle" font-family="Arial, sans-serif" font-size="30" font-weight="700" fill="#0f172a">Nx Monorepo MFE Architecture</text>
+  <rect x="90" y="100" width="440" height="170" rx="18" fill="#ffffff" stroke="#2563eb" stroke-width="3"/>
+  <text x="310" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Shell</text>
+  <text x="310" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#475569">Host / Consumer</text>
+  <text x="310" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#64748b">localhost:3000</text>
+  <text x="310" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Loads shop/ProductList at runtime</text>
+  <rect x="670" y="100" width="440" height="170" rx="18" fill="#ffffff" stroke="#16a34a" stroke-width="3"/>
+  <text x="890" y="145" text-anchor="middle" font-family="Arial, sans-serif" font-size="24" font-weight="700" fill="#0f172a">Shop</text>
+  <text x="890" y="178" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#475569">Remote / Provider</text>
+  <text x="890" y="210" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#64748b">localhost:3001</text>
+  <text x="890" y="242" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Exposes ./ProductList</text>
+  <path d="M530 185 H670" stroke="#475569" stroke-width="4" marker-end="url(#arrow)"/>
+  <text x="600" y="165" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" font-weight="700" fill="#475569">Module Federation</text>
+  <rect x="90" y="390" width="440" height="180" rx="18" fill="#ffffff" stroke="#7c3aed" stroke-width="3"/>
+  <text x="310" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#0f172a">Shared Types</text>
+  <text x="310" y="475" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#475569">libs/types</text>
+  <text x="310" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Product</text>
+  <text x="310" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#64748b">id • name • price</text>
+  <rect x="670" y="390" width="440" height="180" rx="18" fill="#ffffff" stroke="#ea580c" stroke-width="3"/>
+  <text x="890" y="440" text-anchor="middle" font-family="Arial, sans-serif" font-size="23" font-weight="700" fill="#0f172a">Shared UI</text>
+  <text x="890" y="475" text-anchor="middle" font-family="Arial, sans-serif" font-size="16" fill="#475569">libs/ui</text>
+  <text x="890" y="515" text-anchor="middle" font-family="Arial, sans-serif" font-size="17" font-weight="700" fill="#0f172a">Button • Card • Price</text>
+  <text x="890" y="545" text-anchor="middle" font-family="Arial, sans-serif" font-size="14" fill="#64748b">Reusable presentation primitives</text>
+  <path d="M890 270 V390" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)"/>
+  <path d="M670 480 H530" stroke="#64748b" stroke-width="3" marker-end="url(#arrow)" opacity="0"/>
+  <text x="600" y="650" text-anchor="middle" font-family="Arial, sans-serif" font-size="18" font-weight="700" fill="#0f172a">Shop consumes both shared libraries</text>
+  <text x="600" y="682" text-anchor="middle" font-family="Arial, sans-serif" font-size="15" fill="#64748b">Nx workspace aliases: @nx-mfe/types and @nx-mfe/ui</text>
+  <defs><marker id="arrow" markerWidth="10" markerHeight="10" refX="8" refY="3" orient="auto"><path d="M0,0 L0,6 L9,3 z" fill="#475569"/></marker></defs>
+</svg>
